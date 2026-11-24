@@ -113,7 +113,7 @@ CRM para pequenos negócios: leads pontuados, pipeline kanban, command palette, 
 </table>
 
 <details>
-<summary><b>Registro completo: os 9 sistemas</b></summary>
+<summary><b>Registro completo: os 10 sistemas</b></summary>
 <br />
 
 | Código | Sistema | Tipo | Situação | Ver |
@@ -127,6 +127,7 @@ CRM para pequenos negócios: leads pontuados, pipeline kanban, command palette, 
 | SYS-07 | RealCred+ | Landing + simulador | Entregue | [código](https://github.com/ParkNow914/realcredmais) |
 | SYS-08 | Índice de Gestão | Diagnóstico · agronegócio | Entregue | [ficha](https://autarktech.com.br/sistemas/indice-de-gestao/?utm_source=github&utm_medium=perfil) |
 | SYS-09 | Acerto | SaaS · crédito consignado | Produto próprio | [ficha](https://autarktech.com.br/sistemas/acerto/?utm_source=github&utm_medium=perfil) |
+| SYS-10 | Autark Barber | SaaS · barbearias e redes | Produto próprio | [sistema](https://cadeira-zeta.vercel.app) |
 
 </details>
 
@@ -157,7 +158,7 @@ Todo sistema que eu entrego é montado com as mesmas nove peças: um núcleo de 
 
 ## §3 Relatório de campo
 
-Doze avaliações no 99freelas, nota 5.0, 12 recomendações e 12 projetos concluídos, conferidos em 02/11/2026. Três comentários, como os clientes escreveram:
+Treze avaliações no 99freelas, nota 5.0, 13 recomendações e 14 projetos concluídos, conferidos em 23/11/2026. Três comentários, como os clientes escreveram:
 
 > Excelente profissional. Explica bem tudo.
 >
@@ -174,8 +175,8 @@ Doze avaliações no 99freelas, nota 5.0, 12 recomendações e 12 projetos concl
 <table>
 <tr>
 <td align="center" width="25%"><h2>5.0 ★</h2><sub>nota no 99freelas, 100% recomendam</sub></td>
-<td align="center" width="25%"><h2>12</h2><sub>avaliações no 99freelas</sub></td>
-<td align="center" width="25%"><h2>9</h2><sub>sistemas no registro</sub></td>
+<td align="center" width="25%"><h2>13</h2><sub>avaliações no 99freelas</sub></td>
+<td align="center" width="25%"><h2>10</h2><sub>sistemas no registro</sub></td>
 <td align="center" width="25%"><h2>19h–00h</h2><sub>janela habitual, horário de Brasília</sub></td>
 </tr>
 </table>
