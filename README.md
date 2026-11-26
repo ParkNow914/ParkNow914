@@ -3,10 +3,10 @@
 </a>
 
 <p align="center">
-  <a href="https://autarktech.com.br/?utm_source=github&utm_medium=perfil"><img src="https://img.shields.io/badge/site-autarktech.com.br-ff5a1f?style=for-the-badge&labelColor=15181b" alt="Site: autarktech.com.br" /></a>
-  <a href="https://wa.me/5512991743827"><img src="https://img.shields.io/badge/WhatsApp-falar_comigo-3ddc97?style=for-the-badge&logo=whatsapp&logoColor=3ddc97&labelColor=15181b" alt="WhatsApp" /></a>
-  <a href="https://www.99freelas.com.br/user/Alisson_sntsz"><img src="https://img.shields.io/badge/99freelas-5.0_%E2%98%85-ece7dc?style=for-the-badge&labelColor=15181b" alt="Nota 5.0 no 99freelas" /></a>
-  <a href="https://www.linkedin.com/in/alisson-santos-70a327270"><img src="https://img.shields.io/badge/LinkedIn-conectar-ece7dc?style=for-the-badge&logo=linkedin&logoColor=ece7dc&labelColor=15181b" alt="LinkedIn" /></a>
+  <a href="https://autarktech.com.br/?utm_source=github&utm_medium=perfil"><img src="https://img.shields.io/badge/site-autarktech.com.br-0d7050?style=for-the-badge&labelColor=1b1f22" alt="Site: autarktech.com.br" /></a>
+  <a href="https://wa.me/5512991743827"><img src="https://img.shields.io/badge/WhatsApp-falar_comigo-0d7050?style=for-the-badge&logo=whatsapp&logoColor=edf0ef&labelColor=1b1f22" alt="WhatsApp" /></a>
+  <a href="https://www.99freelas.com.br/user/Alisson_sntsz"><img src="https://img.shields.io/badge/99freelas-5.0_%E2%98%85-e4e8e6?style=for-the-badge&labelColor=1b1f22" alt="Nota 5.0 no 99freelas" /></a>
+  <a href="https://www.linkedin.com/in/alisson-santos-70a327270"><img src="https://img.shields.io/badge/LinkedIn-conectar-e4e8e6?style=for-the-badge&logo=linkedin&logoColor=edf0ef&labelColor=1b1f22" alt="LinkedIn" /></a>
 </p>
 
 Eu sou o **Alisson Santos**, fundador da **[Autark](https://autarktech.com.br/?utm_source=github&utm_medium=perfil)**. Construo sistemas que trabalham sozinhos: atendimento de WhatsApp com IA que vende, atende e agenda a qualquer hora, SaaS completos e integrações que tiram o trabalho manual do seu negócio.
@@ -25,7 +25,7 @@ Entregas para clientes, produtos próprios e demonstrações, com o contexto de 
 
 <a href="https://agendazap-three.vercel.app"><img src="assets/projetos/agendazap.webp" alt="AgendaZap: página de agendamento com serviços e preços" /></a>
 
-**SYS-01 · AgendaZap** <img src="https://img.shields.io/badge/-produto_pr%C3%B3prio-ece7dc?style=flat-square" alt="Produto próprio" align="right" /><br />
+**SYS-01 · AgendaZap** <img src="https://img.shields.io/badge/-produto_pr%C3%B3prio-e4e8e6?style=flat-square" alt="Produto próprio" align="right" /><br />
 <sub>SaaS · IA · WhatsApp</sub>
 
 Produto próprio de agendamento para salão, barbearia e estética, com demonstração pública. Reúne agenda, página de reservas e recursos de atendimento e lembretes. Integrações externas dependem das credenciais e da configuração de cada operação.
@@ -39,7 +39,7 @@ Produto próprio de agendamento para salão, barbearia e estética, com demonstr
 
 <img src="assets/projetos/crm.webp" alt="CRM de WhatsApp: inbox com fila e regras de compliance" />
 
-**SYS-02 · CRM de WhatsApp** <img src="https://img.shields.io/badge/-encerrado_pelo_cliente-969188?style=flat-square" alt="Encerrado pelo cliente" align="right" /><br />
+**SYS-02 · CRM de WhatsApp** <img src="https://img.shields.io/badge/-encerrado_pelo_cliente-7c868c?style=flat-square" alt="Encerrado pelo cliente" align="right" /><br />
 <sub>CRM · API oficial da Meta</sub>
 
 Inbox e CRM entregue para operação financeira, com governança de templates, opt-out, auditoria e políticas de retenção de dados. A operação foi encerrada pelo cliente. A apresentação do case preserva seus dados e acessos.
@@ -55,7 +55,7 @@ Filas de processamento · controle de acesso · documentação de operação
 
 <img src="assets/projetos/bia.webp" alt="Loja da Bia: busca por leite mostrando produtos e preços reais" />
 
-**SYS-05 · Bia** <img src="https://img.shields.io/badge/-entregue-ece7dc?style=flat-square" alt="Entregue" align="right" /><br />
+**SYS-05 · Bia** <img src="https://img.shields.io/badge/-entregue-e4e8e6?style=flat-square" alt="Entregue" align="right" /><br />
 <sub>Delivery multicanal · IA · supermercado de bairro</sub>
 
 Delivery entregue para supermercado: catálogo importado do ERP, loja web, Telegram, carrinho, cálculo de taxa e impressão de pedidos. O conector de WhatsApp foi preparado, mas não foi ativado nesse cliente.
@@ -69,7 +69,7 @@ Delivery entregue para supermercado: catálogo importado do ERP, loja web, Teleg
 
 <a href="https://autarktech.com.br/sistemas/realcredmais/?utm_source=github&utm_medium=perfil"><img src="https://autarktech.com.br/assets/realcredmais.webp" alt="RealCred+: simulador de crédito consignado" /></a>
 
-**SYS-07 · RealCred+** <img src="https://img.shields.io/badge/-entregue-ece7dc?style=flat-square" alt="Entregue" align="right" /><br />
+**SYS-07 · RealCred+** <img src="https://img.shields.io/badge/-entregue-e4e8e6?style=flat-square" alt="Entregue" align="right" /><br />
 <sub>Landing + simulador · crédito consignado</sub>
 
 Landing e simulador de crédito consignado, com páginas por modalidade e encaminhamento ao WhatsApp. As regras e fontes ficam identificadas no projeto; a atualização das condições comerciais precisa acompanhar a operação da corretora.
@@ -85,7 +85,7 @@ Código público · simuladores e páginas responsivas
 
 <a href="https://github.com/ParkNow914/ParkNow"><img src="assets/projetos/parknow.webp" alt="ParkNow: estacionamento com pagamento PIX direto" /></a>
 
-**SYS-04 · ParkNow** <img src="https://img.shields.io/badge/-produto_pr%C3%B3prio-ece7dc?style=flat-square" alt="Produto próprio" align="right" /><br />
+**SYS-04 · ParkNow** <img src="https://img.shields.io/badge/-produto_pr%C3%B3prio-e4e8e6?style=flat-square" alt="Produto próprio" align="right" /><br />
 <sub>Produto próprio · backend de estacionamento</sub>
 
 Backend de estacionamento com reservas, atualização em tempo real por Socket.IO e geração de PIX BR Code. O repositório abaixo apresenta a implementação em Node.js, Express e PostgreSQL.
@@ -99,7 +99,7 @@ Backend de estacionamento com reservas, atualização em tempo real por Socket.I
 
 <a href="https://github.com/ParkNow914/flowhub"><img src="assets/projetos/flowhub.webp" alt="FlowHub: CRM SaaS com pipeline kanban" /></a>
 
-**SYS-06 · FlowHub** <img src="https://img.shields.io/badge/-produto_pr%C3%B3prio-ece7dc?style=flat-square" alt="Produto próprio" align="right" /><br />
+**SYS-06 · FlowHub** <img src="https://img.shields.io/badge/-produto_pr%C3%B3prio-e4e8e6?style=flat-square" alt="Produto próprio" align="right" /><br />
 <sub>CRM SaaS · código aberto</sub>
 
 CRM para pequenos negócios: leads pontuados, pipeline kanban, command palette, quatro papéis de acesso e audit log com o antes e o depois de cada alteração.
@@ -217,10 +217,10 @@ Trabalho de forma assíncrona, normalmente das 19h às 00h, todos os dias, no ho
 Me conte por escrito o que você quer automatizar ou construir. Retorno na minha janela de atendimento com os próximos passos e exemplos que possam ser compartilhados.
 
 <p align="center">
-  <a href="https://wa.me/5512991743827"><img src="https://img.shields.io/badge/(12)_99174--3827-WhatsApp-ff5a1f?style=for-the-badge&logo=whatsapp&logoColor=ff5a1f&labelColor=15181b" alt="WhatsApp (12) 99174-3827" /></a>
-  <a href="mailto:contato@autarktech.com.br"><img src="https://img.shields.io/badge/e--mail-contato%40autarktech.com.br-ece7dc?style=for-the-badge&labelColor=15181b" alt="E-mail contato@autarktech.com.br" /></a>
+  <a href="https://wa.me/5512991743827"><img src="https://img.shields.io/badge/(12)_99174--3827-WhatsApp-0d7050?style=for-the-badge&logo=whatsapp&logoColor=edf0ef&labelColor=1b1f22" alt="WhatsApp (12) 99174-3827" /></a>
+  <a href="mailto:contato@autarktech.com.br"><img src="https://img.shields.io/badge/e--mail-contato%40autarktech.com.br-e4e8e6?style=for-the-badge&labelColor=1b1f22" alt="E-mail contato@autarktech.com.br" /></a>
 </p>
 
 ---
 
-<p align="center"><sub><b>Autark</b> · Manual de Operação · Rev. 2026.11 · <a href="https://autarktech.com.br/?utm_source=github&utm_medium=perfil">autarktech.com.br</a> · <a href="https://github.com/ParkNow914/ParkNow914.github.io">código do site</a></sub></p>
+<p align="center"><sub><b>Autark</b> · Prancha Técnica · Rev. 2026.11 · <a href="https://autarktech.com.br/?utm_source=github&utm_medium=perfil">autarktech.com.br</a> · <a href="https://github.com/ParkNow914/ParkNow914.github.io">código do site</a></sub></p>

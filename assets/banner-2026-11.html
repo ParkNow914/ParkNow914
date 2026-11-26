@@ -1,7 +1,39 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Autark · Alisson Santos</title><style>
-@font-face{font-family:Hubot;src:url('banner-src/src__fonts__hubot.woff2');font-weight:600 900;font-stretch:75% 100%}
-@font-face{font-family:Mona;src:url('banner-src/src__fonts__mona.woff2');font-weight:400 700}
-@font-face{font-family:Martian;src:url('banner-src/src__fonts__martian.woff2');font-weight:400 600}
-*{box-sizing:border-box}html,body{margin:0;width:1584px;height:396px;overflow:hidden}body{background:#15181b;color:#ece7dc;background-image:radial-gradient(circle,#ece7dc17 1px,transparent 1.3px);background-size:22px 22px;font-family:Mona}
-.frame{position:absolute;inset:18px;border:1px solid #465058}.brand{position:absolute;left:64px;top:42px;font-family:Hubot;font-weight:850;font-stretch:75%;font-size:36px;letter-spacing:.02em;display:flex;align-items:center;gap:12px}.brand img{width:33px;height:33px}.who{position:absolute;left:390px;top:43px;color:#c6c1b6;font:500 18px Martian}.copy{position:absolute;left:390px;top:100px;margin:0;font:850 78px/.96 Hubot;font-stretch:75%;letter-spacing:-.02em}.copy span{color:#ff5a1f}.stack{position:absolute;left:394px;bottom:45px;font:500 16px Martian;color:#c6c1b6}.fig{position:absolute;right:42px;top:42px;height:310px;width:310px;object-fit:contain;opacity:.8}.rule{position:absolute;left:356px;top:46px;height:304px;width:1px;background:#465058}
-</style><body><div class="frame"></div><div class="brand"><img src="banner-src/logo.svg" alt=""> AUTARK</div><div class="rule"></div><div class="who">Alisson Santos · Desenvolvedor Full Stack</div><h1 class="copy">Sistemas web.<br><span>Automação com IA.</span></h1><p class="stack">React · Next.js · Node.js · PostgreSQL</p><img class="fig" src="banner-src/public__figs__fig1-explodida-662.webp" alt="Núcleo de regras e canais em vista explodida"></body></html>
+/* Capa do perfil (GitHub e LinkedIn, 1584x396) no visual do site: a prancha técnica.
+   Papel vegetal frio, traço grafite, uma tinta verde só no endereço.
+   O canto inferior esquerdo fica livre: no LinkedIn a foto do perfil cobre essa área. */
+@font-face{font-family:Geologica;src:url('banner-src/geologica.woff2') format('woff2');font-weight:100 900}
+@font-face{font-family:Sofia;src:url('banner-src/sofia-condensed.woff2') format('woff2');font-weight:100 900}
+*{box-sizing:border-box;margin:0}
+html,body{width:1584px;height:396px;overflow:hidden}
+body{position:relative;background:#edf0ef;color:#1b1f22;font-family:Geologica,sans-serif;font-synthesis:none}
+.moldura{position:absolute;inset:18px;border:1.5px solid #1b1f22;
+  background:repeating-linear-gradient(90deg,#1b1f22 0 1px,transparent 1px 6.25%) top left/100% 8px no-repeat,
+             repeating-linear-gradient(90deg,#1b1f22 0 1px,transparent 1px 6.25%) bottom left/100% 8px no-repeat}
+.malha{position:absolute;right:18px;top:18px;bottom:18px;width:460px;border-left:1px solid rgba(27,31,34,.45);
+  background-image:linear-gradient(rgba(27,31,34,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(27,31,34,.07) 1px,transparent 1px);background-size:22px 22px}
+.marca{position:absolute;left:62px;top:50px;display:flex;align-items:center;gap:12px;font-weight:650;font-size:32px;letter-spacing:-.01em}
+.marca img{width:32px;height:32px}
+.regua{position:absolute;left:356px;top:50px;height:296px;border-left:1.5px solid #1b1f22}
+.quem{position:absolute;left:390px;top:52px;font-family:Sofia;font-weight:650;font-size:19px;letter-spacing:.07em;text-transform:uppercase;color:#545d63}
+h1{position:absolute;left:388px;top:96px;font-weight:620;font-size:70px;line-height:1.0;letter-spacing:-.03em}
+h1 span{display:block}
+.pilha{position:absolute;left:390px;bottom:50px;display:flex;border:1.5px solid #1b1f22;font-family:Sofia;font-weight:650;font-size:17px;letter-spacing:.06em;text-transform:uppercase}
+.pilha span{padding:7px 14px 6px;border-left:1px solid #1b1f22}
+.pilha span:first-child{border-left:0}
+.dom{position:absolute;right:500px;bottom:50px;font-weight:600;font-size:19px;background:#0d7050;color:#edf0ef;padding:8px 18px}
+.fig{position:absolute;right:62px;top:34px;width:372px;height:286px;display:flex;align-items:center;justify-content:center}
+.fig img{max-width:100%;max-height:100%}
+.cap{position:absolute;right:58px;bottom:34px;font-family:Sofia;font-weight:650;font-size:14px;letter-spacing:.07em;text-transform:uppercase;color:#353c41}
+</style><body>
+<div class="moldura"></div>
+<div class="malha"></div>
+<div class="marca"><img src="banner-src/logo.svg" alt="">Autark</div>
+<div class="regua"></div>
+<p class="quem">Alisson Santos · Desenvolvedor full stack</p>
+<h1><span>Sistemas web.</span><span>Automação com IA.</span></h1>
+<p class="pilha"><span>React</span><span>Next.js</span><span>Node.js</span><span>PostgreSQL</span></p>
+<span class="dom">autarktech.com.br</span>
+<div class="fig"><img src="banner-src/cerebro-explodido.svg" alt="Núcleo de regras e canais em vista explodida"></div>
+<p class="cap">Fig. 1 · Cérebro Autark, vista explodida</p>
+</body></html>
